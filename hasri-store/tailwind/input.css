@@ -1,0 +1,306 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/fonts/Cairo-Arabic.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27-1EE29, U+1EE2B-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'Cairo';
+  src: url('/fonts/Cairo-Latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Tajawal'; src: url('/fonts/Tajawal-Arabic-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27-1EE29, U+1EE2B-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: 'Tajawal'; src: url('/fonts/Tajawal-Arabic-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27-1EE29, U+1EE2B-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: 'Tajawal'; src: url('/fonts/Tajawal-Arabic-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27-1EE29, U+1EE2B-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: 'Tajawal'; src: url('/fonts/Tajawal-Arabic-800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27-1EE29, U+1EE2B-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: 'Tajawal'; src: url('/fonts/Tajawal-Latin-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Tajawal'; src: url('/fonts/Tajawal-Latin-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Tajawal'; src: url('/fonts/Tajawal-Latin-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Tajawal'; src: url('/fonts/Tajawal-Latin-800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@layer base {
+  :root {
+    --bg: #08080a;
+    --bg-soft: #101014;
+    --panel: #141418;
+    --panel-2: #1c1c22;
+    --line: #2a2b32;
+    --line-light: #4a4d57;
+    --red: #d12c2b;
+    --red-hover: #e63938;
+    --silver: #a3a6ad;
+    --silver-bright: #dcdedf;
+    --ink: #f4f5f7;
+    --muted: #9fa2ab;
+    color-scheme: dark;
+  }
+  html { @apply scroll-smooth; }
+  body { @apply min-h-screen bg-hasri-black font-sans text-slate-100 antialiased; line-height: 1.55; }
+  a { @apply text-inherit no-underline; }
+  button, input, select, textarea { @apply font-sans; }
+  button { @apply cursor-pointer text-inherit; }
+  img { @apply max-w-full; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-hasri-chrome; }
+}
+
+@layer components {
+  .site-container { @apply mx-auto w-full max-w-screen-xl; padding-inline: 1rem; }
+  .inline-icon { @apply inline-flex shrink-0 items-center justify-center; }
+  .inline-icon svg { @apply h-full w-full; }
+  .icon-xs { width: 15px; height: 15px; }
+  .icon-sm { width: 18px; height: 18px; }
+  .icon-md { width: 22px; height: 22px; }
+  .icon-lg { width: 30px; height: 30px; }
+  .icon-xl { width: 52px; height: 52px; }
+  .announce-bar { @apply border-b border-white/10 bg-gradient-to-r from-hasri-black via-hasri-red/20 to-hasri-black px-4 py-2 text-center text-sm font-bold text-hasri-chrome; }
+  .site-header { @apply sticky top-0 z-40 border-b border-white/10 bg-hasri-black/90 backdrop-blur-xl; }
+  .header-inner { @apply flex flex-wrap items-center justify-between gap-3 py-3; min-height: 72px; }
+  .brand { @apply flex items-center gap-3; }
+  .brand-logo { @apply flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border border-hasri-silver/40 bg-black shadow-glow; }
+  .brand-logo img { @apply h-full w-full object-cover; }
+  .brand-title { @apply font-display text-lg font-black leading-tight text-white; }
+  .brand-sub { @apply text-xs font-semibold text-hasri-silver; }
+  .nav-links { @apply hidden items-center gap-6 text-sm font-bold text-slate-400 md:flex; }
+  .nav-links a { @apply whitespace-nowrap transition-colors duration-200 hover:text-white; }
+  .nav-links a.active { @apply text-white; }
+  .header-actions { @apply flex items-center gap-2; }
+  .admin-entry-btn { @apply border-hasri-silver/20 text-slate-300; }
+  .admin-entry-btn:hover { @apply border-hasri-red/50 text-white; }
+  .currency-pill { @apply inline-flex rounded-full border border-white/10 bg-black/50 p-1; }
+  .currency-pill button { @apply rounded-full px-3 py-1.5 text-xs font-extrabold text-slate-400 transition; }
+  .currency-pill button.active { @apply bg-hasri-red text-white; }
+
+  .btn { @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-extrabold transition duration-200; }
+  .btn-red { @apply border border-hasri-red/70 bg-hasri-red text-white shadow-lg shadow-hasri-red/20 hover:-translate-y-0.5 hover:bg-red-700; }
+  .btn-ghost { @apply border border-white/10 bg-white/5 text-white hover:border-hasri-silver/40 hover:bg-white/10; }
+  .btn-green { @apply border border-emerald-400/20 bg-emerald-700 text-white hover:bg-emerald-600; }
+  .btn-sm { @apply min-h-9 px-3 py-1.5 text-xs; }
+  .btn:disabled { @apply cursor-not-allowed opacity-50; }
+
+  .hero { @apply relative overflow-hidden border-b border-white/5; background: radial-gradient(ellipse at 50% 12%, rgba(209,44,43,.20), transparent 48%), radial-gradient(ellipse at 85% 24%, rgba(163,166,173,.10), transparent 34%), linear-gradient(155deg,#111115 0%,#08080a 72%); }
+  .hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .28; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size: 44px 44px; mask-image: linear-gradient(to bottom,black,transparent); }
+  .hero-inner { @apply relative z-10 mx-auto max-w-screen-xl px-4 py-10 text-center md:py-14; }
+  .hero-logo-emblem { @apply mx-auto mb-5 h-28 w-28 rounded-full border-[3px] border-hasri-silver/40 bg-black p-[3px] shadow-glow; }
+  .hero-logo-emblem img { @apply h-full w-full rounded-full object-cover; }
+  .hero-badge { @apply mx-auto mb-5 inline-flex max-w-full items-center justify-center gap-2 rounded-full border border-hasri-silver/20 bg-white/5 px-4 py-2 text-xs font-bold text-hasri-chrome sm:text-sm; }
+  .pulse-dot { @apply h-2.5 w-2.5 shrink-0 rounded-full bg-hasri-red; box-shadow: 0 0 0 6px rgba(209,44,43,.12); }
+  .hero-title { @apply mb-4 font-display text-3xl font-black leading-tight sm:text-5xl; }
+  .grad-red { @apply bg-gradient-to-l from-hasri-red via-hasri-chrome to-hasri-silver bg-clip-text text-transparent; }
+  .hero-desc { @apply mx-auto mb-7 max-w-2xl text-base leading-8 text-slate-400; }
+  .hero-cta { @apply mb-8 flex flex-col flex-wrap justify-center gap-3 sm:flex-row; }
+  .stats-grid { @apply mx-auto grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-4; }
+  .stat-card { @apply rounded-2xl border border-white/10 bg-white/[.035] p-3 shadow-card sm:p-4; }
+  .stat-num { @apply font-display text-xl font-black text-hasri-chrome sm:text-2xl; }
+  .stat-label { @apply text-xs font-semibold text-slate-400; }
+
+  .new-arrivals-section { @apply relative my-7 overflow-hidden rounded-3xl border border-hasri-red/25 bg-gradient-to-br from-hasri-panel via-hasri-ink to-black p-4 shadow-card sm:p-6; }
+  .section-head { @apply mb-5 flex flex-wrap items-center justify-between gap-4; }
+  .new-tag-pill { @apply inline-flex items-center gap-1.5 rounded-full border border-hasri-red/40 bg-hasri-red/15 px-3 py-1 text-xs font-extrabold text-red-200; }
+  .new-rail { @apply grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4; }
+
+  .catalog-toolbar { @apply my-5 flex flex-col gap-3 rounded-2xl border border-white/10 bg-hasri-panel/70 p-3 sm:p-4; }
+  .search-sort-row { @apply flex flex-col gap-3 sm:flex-row; }
+  .search-box { @apply relative min-w-0 flex-1; }
+  .search-box input { @apply h-12 w-full rounded-xl border border-white/10 bg-black/30 px-4 pe-11 text-sm text-white placeholder:text-slate-500 focus:border-hasri-red focus:outline-none focus:ring-2 focus:ring-hasri-red/20; }
+  .search-icon { @apply absolute end-4 top-1/2 -translate-y-1/2 text-hasri-silver; }
+  .select-input { @apply min-h-11 rounded-xl border border-white/10 bg-hasri-panel px-3 text-sm font-bold text-white focus:border-hasri-red focus:outline-none; }
+  .category-tabs { @apply flex gap-2 overflow-x-auto pb-1; scrollbar-width: none; }
+  .category-tabs::-webkit-scrollbar { display: none; }
+  .cat-chip { @apply shrink-0 whitespace-nowrap rounded-full border border-white/10 bg-black/30 px-4 py-2 text-xs font-bold text-slate-400 transition hover:border-hasri-silver/40 hover:text-white; }
+  .cat-chip.active { @apply border-hasri-red/70 bg-hasri-red/15 text-white shadow-sm; }
+  .product-grid { @apply grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4; }
+
+  .product-card { @apply relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-hasri-panel to-hasri-black shadow-card transition duration-300 hover:-translate-y-1 hover:border-hasri-silver/30 hover:shadow-premium; }
+  .product-card.is-new-card { @apply border-hasri-red/30; }
+  .card-media { @apply relative aspect-[1.12/1] cursor-zoom-in overflow-hidden bg-white; }
+  .card-media img { @apply h-full w-full bg-white p-2 object-contain transition duration-300 group-hover:scale-105; }
+  .card-badges { @apply pointer-events-none absolute inset-x-3 top-3 z-10 flex items-start justify-between gap-2; }
+  .badge { @apply rounded-full border px-2.5 py-1 text-[11px] font-extrabold leading-tight; }
+  .badge-new { @apply border-hasri-red/50 bg-hasri-red text-white shadow-md shadow-hasri-red/20; }
+  .badge-sale { @apply border-emerald-400/30 bg-emerald-950/70 text-emerald-300; }
+  .badge-low { @apply border-amber-400/30 bg-amber-950/80 text-amber-200; }
+  .badge-out { @apply border-red-400/30 bg-red-950/80 text-red-200; }
+  .zoom-hint { @apply absolute bottom-2 start-2 rounded-md bg-black/70 px-2 py-1 text-[10px] font-bold text-white; }
+  .card-body { @apply flex flex-1 flex-col gap-3 p-4; }
+  .card-cat { @apply mb-1 inline-flex rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-bold text-hasri-silver; }
+  .card-title { @apply font-display text-base font-extrabold leading-snug text-white; min-height: 2.65em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card-desc { @apply text-xs leading-6 text-slate-400; min-height: 3em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .color-row { @apply flex min-h-8 flex-wrap items-center gap-2; }
+  .swatch { @apply h-5 w-5 rounded-full border-2 border-white/30 transition hover:scale-110; }
+  .swatch.selected { @apply outline outline-2 outline-offset-2 outline-hasri-red; }
+  .color-chip-text { @apply rounded-lg border border-white/10 bg-white/5 px-2 py-1 text-[11px] text-slate-300; }
+  .color-chip-text.selected { @apply border-hasri-red bg-hasri-red/15 text-white; }
+  .price-qty-row { @apply mt-auto flex items-center justify-between gap-2 pt-2; }
+  .qty-stepper { @apply inline-flex items-center overflow-hidden rounded-lg border border-white/10 bg-black/30; }
+  .qty-stepper button { @apply h-8 w-8 text-base font-black text-slate-300 transition hover:bg-white/10 hover:text-white; }
+  .qty-stepper span { @apply min-w-7 text-center text-sm font-extrabold text-white; }
+  .price-block { @apply text-start; }
+  .price-current { @apply font-display text-lg font-black text-hasri-chrome; }
+  .price-old { @apply block text-xs text-slate-500 line-through; }
+  .pagination-bar { @apply my-8 flex items-center justify-center gap-3; }
+
+  .cart-fab { @apply fixed bottom-4 start-4 z-40 inline-flex min-h-12 items-center gap-2 rounded-full border border-white/15 bg-gradient-to-r from-hasri-red to-red-800 px-4 py-3 font-extrabold text-white shadow-xl shadow-hasri-red/25 backdrop-blur; }
+  .cart-badge { @apply inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-white px-1.5 text-xs font-black text-hasri-red; }
+
+  .modal-backdrop { @apply fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm; }
+  .modal-backdrop.open { @apply flex; }
+  .modal-panel { @apply flex max-h-[92dvh] w-full max-w-xl flex-col overflow-hidden rounded-3xl border border-white/10 bg-hasri-panel shadow-premium; }
+  .modal-header { @apply flex items-center justify-between border-b border-white/10 px-5 py-4; }
+  .modal-body { @apply flex-1 overflow-y-auto p-5; }
+  #cartModal { @apply items-stretch justify-start p-0; }
+  #cartModal .modal-panel { @apply h-dvh max-h-dvh max-w-[470px] rounded-s-3xl rounded-e-none border-e-0; transform: translateX(105%); transition: transform 260ms cubic-bezier(.2,.8,.2,1); }
+  #cartModal.open .modal-panel { transform: translateX(0); }
+  #cartModal .modal-header { padding-top: max(1rem,env(safe-area-inset-top,0px)); background: rgba(20,20,24,.96); }
+  #cartModal .modal-body { padding-bottom: max(1rem,env(safe-area-inset-bottom,0px)); }
+
+  .form-group { @apply mb-4; }
+  .form-label { @apply mb-1.5 block text-sm font-bold text-slate-200; }
+  .form-input { @apply w-full rounded-xl border border-white/10 bg-black/25 px-3 py-3 text-sm text-white transition focus:border-hasri-red focus:outline-none focus:ring-2 focus:ring-hasri-red/20; }
+  .form-input::placeholder { @apply text-slate-500; }
+  .radio-cards { @apply grid grid-cols-1 gap-2 sm:grid-cols-3; }
+  .radio-card { @apply flex min-h-12 cursor-pointer items-center gap-2 rounded-xl border border-white/10 bg-black/20 px-3 py-3 text-sm font-bold text-slate-300 transition hover:border-hasri-silver/40; }
+  .radio-card:has(input:checked) { @apply border-hasri-red bg-hasri-red/10 text-white ring-1 ring-hasri-red/30; }
+
+  .toast-container { @apply fixed start-3 top-20 z-[80] flex max-w-sm flex-col gap-2; }
+  .toast { @apply rounded-2xl border border-hasri-red/40 border-s-4 border-s-hasri-red bg-hasri-panel p-4 text-white shadow-premium; }
+  .site-footer { @apply mt-12 border-t border-white/10 py-8 text-sm text-slate-400; }
+
+  /* Admin dashboard */
+  .admin-body { @apply min-h-screen bg-hasri-black font-sans text-slate-100; background-image: radial-gradient(ellipse at 90% 0%,rgba(209,44,43,.12),transparent 34%), radial-gradient(ellipse at 0% 48%,rgba(163,166,173,.06),transparent 32%); }
+  .admin-app { @apply min-h-screen; }
+  .admin-topbar { @apply sticky top-0 z-40 border-b border-white/10 bg-hasri-black/85 backdrop-blur-xl; }
+  .admin-header-inner { @apply flex min-h-[76px] flex-wrap items-center justify-between gap-4 py-3; }
+  .admin-header-brand { @apply flex min-w-0 items-center gap-3; }
+  .admin-header-actions { @apply flex flex-wrap items-center gap-2; }
+  .admin-layout { @apply mx-auto grid max-w-screen-2xl items-start gap-5 px-4 pb-7 pt-5; grid-template-columns: 250px minmax(0,1fr); }
+  .admin-sidebar { @apply sticky top-[94px] overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-hasri-panel to-hasri-black p-4 shadow-card; }
+  .admin-sidebar-head { @apply flex items-center gap-3 border-b border-white/10 pb-4; }
+  .admin-sidebar-mark { @apply grid h-11 w-11 shrink-0 place-items-center rounded-2xl border border-hasri-red/30 bg-hasri-red/10 text-xl shadow-glow; }
+  .admin-sidebar-kicker { @apply text-[10px] font-black uppercase tracking-[.2em] text-hasri-silver; }
+  .admin-sidebar-title { @apply mt-0.5 block font-display text-sm font-black text-white; }
+  .admin-sidebar-caption { @apply mb-2 mt-5 px-2 text-[10px] font-extrabold text-slate-500; }
+  .admin-tabs { @apply my-3 flex flex-col gap-1.5 border-0 p-0; }
+  .admin-tab { @apply flex min-h-12 w-full items-center justify-start gap-3 rounded-xl border border-transparent bg-transparent px-3 py-2.5 text-start text-sm font-bold text-slate-400 transition hover:border-white/10 hover:bg-white/5 hover:text-white; }
+  .admin-tab-icon { @apply grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white/5 text-base; }
+  .admin-tab.active { @apply border-hasri-red/25 bg-gradient-to-l from-hasri-red/20 to-hasri-red/5 text-white shadow-inner; }
+  .admin-tab.active .admin-tab-icon { @apply bg-hasri-red/25; }
+  .admin-tab-order-count { @apply ms-auto rounded-full bg-hasri-red px-2 py-0.5 text-[10px] font-black text-white; }
+  .admin-sidebar-bottom { @apply mt-5 rounded-2xl border border-white/10 bg-black/20 p-3; }
+  .admin-sidebar-status { @apply flex items-center gap-2 text-xs font-bold text-slate-300; }
+  .admin-live-dot { width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 5px rgba(74,222,128,.10); }
+  .admin-sidebar-bottom p { @apply mt-2 text-[11px] leading-5 text-slate-500; }
+  .admin-main-col { @apply min-w-0; }
+  .admin-dashboard-panels { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,310px),1fr)); gap: 1rem; }
+  .admin-form-grid-two { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
+  .admin-product-top-grid { display: grid; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); gap: .7rem; }
+  .admin-product-price-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .65rem; }
+  .admin-page-head { @apply mb-5 flex flex-wrap items-center justify-between gap-4; }
+  .admin-page-eyebrow { @apply text-[10px] font-black uppercase tracking-[.22em] text-hasri-silver; }
+  .admin-page-title { @apply mt-1 font-display text-2xl font-black text-white sm:text-3xl; }
+  .admin-page-desc { @apply mt-1 max-w-2xl text-sm leading-6 text-slate-400; }
+  .admin-status-chip { @apply inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-950/35 px-3 py-2 text-xs font-bold text-emerald-200; }
+  .admin-welcome { @apply relative mb-5 flex flex-wrap items-center justify-between gap-5 overflow-hidden rounded-3xl border border-hasri-red/25 bg-gradient-to-l from-hasri-red/20 via-hasri-panel to-hasri-ink p-5 shadow-card sm:p-6; }
+  .admin-welcome::after { content: ''; position: absolute; inset-block: -6rem; inset-inline-end: 18%; width: 18rem; pointer-events: none; background: radial-gradient(circle,rgba(209,44,43,.22),transparent 68%); }
+  .admin-welcome-copy { @apply relative z-10; }
+  .admin-welcome-kicker { @apply mb-2 inline-flex rounded-full border border-hasri-red/30 bg-hasri-red/10 px-3 py-1 text-[10px] font-black tracking-wider text-red-200; }
+  .admin-welcome-title { @apply font-display text-xl font-black text-white sm:text-2xl; }
+  .admin-welcome-copy p { @apply mt-1 max-w-xl text-sm leading-6 text-slate-300; }
+  .admin-welcome-actions { @apply relative z-10 flex flex-wrap gap-2; }
+  .admin-welcome-actions .btn { @apply min-h-11; }
+  .admin-footer { @apply mx-auto flex max-w-screen-2xl flex-wrap items-center justify-between gap-3 border-t border-white/10 px-4 py-5 text-xs text-slate-500; }
+  .admin-footer-credit { @apply font-bold text-hasri-silver; direction: ltr; text-align: left; }
+  .admin-login { @apply relative flex min-h-screen items-center justify-center overflow-hidden px-4 py-10; background: radial-gradient(ellipse at 50% 35%,rgba(209,44,43,.16),transparent 42%), #08080a; }
+  .admin-login::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .3; background-image: linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px); background-size: 42px 42px; mask-image: linear-gradient(to bottom,black,transparent 80%); }
+  .admin-login-card { @apply relative z-10 w-full max-w-md rounded-3xl border border-white/10 bg-hasri-panel/95 p-6 text-center shadow-premium sm:p-8; }
+  .admin-login-card .brand-logo { @apply mx-auto mb-4 h-16 w-16 border-2 border-hasri-silver/40; }
+  .admin-login-kicker { @apply mb-3 inline-flex rounded-full border border-hasri-red/25 bg-hasri-red/10 px-3 py-1 text-[10px] font-black tracking-wider text-red-200; }
+  .admin-login-title { @apply mb-1 font-display text-2xl font-black text-white; }
+  .admin-login-subtitle { @apply mb-6 text-sm leading-6 text-slate-400; }
+  .admin-login-footnote { @apply mt-5 border-t border-white/10 pt-4 text-xs leading-5 text-slate-500; }
+  .footer-credit-row { @apply mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-4 text-xs text-slate-500; }
+  .footer-credit-name { @apply font-bold text-hasri-silver; direction: ltr; text-align: left; }
+
+  .kpi-grid { @apply mb-5 grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4; }
+  .kpi-card { @apply relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-hasri-panel to-hasri-ink p-4 shadow-card; }
+  .kpi-card::after { content: ''; position: absolute; inset-inline-end: -2rem; inset-block-end: -3rem; width: 7rem; height: 7rem; border-radius: 50%; background: radial-gradient(circle,rgba(209,44,43,.12),transparent 70%); pointer-events: none; }
+  .kpi-val { @apply mt-1 font-display text-2xl font-black text-white; }
+  .panel-box { @apply mb-4 rounded-2xl border border-white/10 bg-hasri-panel/90 p-4 shadow-card; }
+  .admin-table-wrap { @apply overflow-x-auto rounded-xl border border-white/10; }
+  table.admin-table { @apply w-full border-collapse text-sm; }
+  table.admin-table th, table.admin-table td { @apply border-b border-white/10 px-3 py-3 text-start align-middle; }
+  table.admin-table th { @apply bg-black/20 text-xs font-extrabold text-slate-400; }
+  .toggle-pill { @apply rounded-full border border-white/10 px-3 py-1 text-xs font-extrabold; }
+  .toggle-pill.on { @apply border-hasri-red/50 bg-hasri-red/15 text-red-200; }
+  .toggle-pill.off { @apply bg-white/5 text-slate-400; }
+  .icon-picker-grid { @apply flex flex-wrap gap-2; }
+  .icon-choice { @apply inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-black/20 text-hasri-silver transition hover:border-hasri-red hover:text-white; }
+  .icon-choice.selected { @apply border-hasri-red bg-hasri-red/15 text-white; }
+}
+
+@media (min-width: 640px) {
+  .site-container { padding-inline: 1.5rem; }
+  .hero-cta .btn { width: auto; }
+}
+@media (max-width: 767px) {
+  .admin-form-grid-two, .admin-product-top-grid, .admin-product-price-grid { grid-template-columns: minmax(0,1fr); }
+  .admin-layout { grid-template-columns: minmax(0,1fr); gap: .75rem; padding-inline: .75rem; }
+  .admin-sidebar { position: static; top: auto; padding: .8rem; }
+  .admin-sidebar-caption { display: none; }
+  .admin-tabs { flex-direction: row; margin: .7rem 0 0; overflow-x: auto; padding-bottom: .15rem; scrollbar-width: none; }
+  .admin-tabs::-webkit-scrollbar { display: none; }
+  .admin-tab { flex: 0 0 auto; width: auto; min-height: 2.6rem; gap: .4rem; padding: .4rem .7rem; font-size: .78rem; }
+  .admin-tab-icon { width: 1.85rem; height: 1.85rem; font-size: .9rem; }
+  .admin-sidebar-bottom { display: none; }
+  .admin-page-head { align-items: flex-start; }
+  .admin-page-title { font-size: 1.45rem; }
+  .admin-welcome { padding: 1rem; }
+  .admin-welcome-title { font-size: 1.25rem; }
+  .admin-footer { padding-inline: .75rem; }
+  .header-inner { min-height: 62px; gap: .6rem; }
+  .brand-logo { width: 42px; height: 42px; }
+  .brand-title { font-size: 1rem; }
+  .brand-sub { font-size: .68rem; }
+  .header-actions { gap: .35rem; }
+  .header-actions .btn { padding-inline: .6rem; font-size: .72rem; }
+  .nav-links { display: flex; order: 3; flex: 1 0 100%; gap: 1rem; overflow-x: auto; padding: .2rem .1rem .5rem; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { flex: 0 0 auto; white-space: nowrap; font-size: .8rem; }
+  .hero-inner { padding-top: 1.7rem; }
+  .hero-badge { border-radius: 14px; line-height: 1.6; }
+  .stats-grid { gap: .6rem; }
+  .stat-card { padding: .7rem .45rem; }
+  .stat-num { font-size: 1.1rem; }
+  .card-media { aspect-ratio: 1 / 1; }
+  .card-body { padding: .75rem; gap: .6rem; }
+  .card-title { font-size: .9rem; }
+  .card-desc { font-size: .78rem; }
+  .price-current { font-size: .98rem; }
+  .qty-stepper button { width: 26px; }
+  .toast-container { inset-inline: .75rem; max-width: none; }
+  #cartModal .modal-panel { width: min(100vw,470px); max-width: 100vw; border-radius: 0; }
+}
+@media (max-width: 420px) {
+  .admin-tab { padding: .38rem .55rem; font-size: .7rem; }
+  .admin-tab-icon { display: none; }
+  .admin-entry-label { display: none; }
+  .admin-header-brand .brand-sub { display: none; }
+  .admin-header-actions { gap: .35rem; }
+  .admin-header-actions .btn { padding-inline: .55rem; }
+}
+@media (max-width: 360px) {
+  .product-grid, .new-rail { @apply grid-cols-1; }
+  .header-actions .btn { display: none; }
+  .header-actions .admin-entry-btn { display: inline-flex; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
